@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>School Past Papers</title>
+</head>
+<body>
+    <h1>School Past Papers</h1>
+    <p>Welcome! Download past papers below.</p>
+
+    <h2>Class 6</h2>
+    <a href="math6.pdf">Math Past Paper</a>
+
+    <h2>Class 7</h2>
+    <a href="english7.pdf">English Past Paper</a>
+</body>
+</html>
